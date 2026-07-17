@@ -99,7 +99,7 @@ is reproducible from the raw `.ndjson` history — nothing is self-reported by
 providers.
 
 The full history (743+ hourly records and growing) is also published as a
-dataset for anyone studying provider performance over time.
+[dataset on Kaggle](https://www.kaggle.com/datasets/c0sbyy/llm-inference-latency-benchmark) for anyone studying provider performance over time.
 
 ## Design choices
 
